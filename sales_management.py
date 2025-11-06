@@ -14,7 +14,7 @@ st.title("AI Sales Management Bot (CFA)")
 
 # --- Initialization of Session State ---
 if 'messages' not in st.session_state:
-    st.session_state['messages'] = [{"role": "bot", "content": "Hello! I'm your AI Sales Manager 🤖\nTry 'add sale apple 5 200' to begin."}]
+    st.session_state['messages'] = [{"role": "bot", "content": "Hello! I'm Sally, your AI Sales Manager 👩🏽 🤖\nTry 'add sale apple 5 200' to begin."}]
 if 'sales_df' not in st.session_state:
     st.session_state['sales_df'] = pd.DataFrame(columns=["Product", "Quantity", "Price (CFA)", "Total (CFA)"])
 if 'customers_df' not in st.session_state:
@@ -218,5 +218,6 @@ with col2:
     with tab2:
         st.subheader("Products")
         st.dataframe(st.session_state['products_df'], width='stretch', hide_index=True)
+
 
 # Note: The original Tkinter app's `root.mainloop()` is replaced by Streamlit's implicit loop.
